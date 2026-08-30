@@ -1,0 +1,22 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "Complete Full-Stack Library Management System (React + Node.js + Express + MySQL)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "db:init": "node database/init-db.js",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix frontend run build"
+  },
+  "keywords": [
+    "library-management",
+    "react",
+    "nodejs",
+    "express",
+    "mysql",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC"
+}
